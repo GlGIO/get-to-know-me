@@ -1,7 +1,9 @@
+import Image from "next/image";
 import CursorEffects from "./CursorEffects";
 import ProfileChat from "./ProfileChat";
 import RecruiterTools from "./RecruiterTools";
 import { getRecruiterPrompt } from "@/lib/profile";
+import fotoMinha from "@/assets/Fotominha.png";
 
 export default function HomePage() {
   const recruiterPrompt = getRecruiterPrompt();
@@ -31,6 +33,18 @@ export default function HomePage() {
             </div>
 
             <div className="hero-split">
+              <div className="hero-photo-col">
+                <div className="hero-photo-wrap">
+                  <Image
+                    src={fotoMinha}
+                    alt="Giovanni Sandrini"
+                    fill
+                    sizes="360px"
+                    className="hero-photo"
+                    priority
+                  />
+                </div>
+              </div>
               <h1 className="hero-name">
                 <span className="hero-line">GIOVANNI</span>
                 <span className="hero-line">
