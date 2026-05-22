@@ -1,12 +1,7 @@
-import Image from "next/image";
 import CursorEffects from "./CursorEffects";
 import ProfileChat from "./ProfileChat";
 import RecruiterTools from "./RecruiterTools";
-import WorkVideoPreview from "./WorkVideoPreview";
 import { getRecruiterPrompt } from "@/lib/profile";
-import abasteceShopImage from "@/assets/abastece_shop.png";
-import checklistImage from "@/assets/checklist_screenshot.png";
-import fotoMinha from "@/assets/Fotominha.png";
 
 export default function HomePage() {
   const recruiterPrompt = getRecruiterPrompt();
@@ -21,13 +16,6 @@ export default function HomePage() {
           <div className="nav-links">
             <a href="#about">About</a>
             <a href="#work">Work</a>
-            <a
-              href="https://github.com/GlGIO"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              GitHub
-            </a>
             <a href="mailto:sandrini.dev@gmail.com">Email</a>
           </div>
         </nav>
@@ -43,18 +31,6 @@ export default function HomePage() {
             </div>
 
             <div className="hero-split">
-              <div className="hero-photo-col">
-                <div className="hero-photo-wrap">
-                  <Image
-                    src={fotoMinha}
-                    alt="Giovanni Sandrini"
-                    fill
-                    sizes="360px"
-                    className="hero-photo"
-                    priority
-                  />
-                </div>
-              </div>
               <h1 className="hero-name">
                 <span className="hero-line">GIOVANNI</span>
                 <span className="hero-line">
@@ -233,20 +209,9 @@ export default function HomePage() {
                 <span className="work-num">01</span>
                 <div className="work-body">
                   <div className="work-top">
-                    <h3 className="work-title">Yandeh Product Suite</h3>
+                    <h3 className="work-title">Retail B2B Platform Suite</h3>
                     <span className="work-period">2025 — Present</span>
                   </div>
-                  <p className="work-company">
-                    <a
-                      href="https://yandeh.com/"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="work-company-link"
-                    >
-                      Yandeh
-                    </a>{" "}
-                    · Business Tech in Retail · $100M GMV
-                  </p>
                   <p className="work-desc">
                     Product work across multiple surfaces inside the same
                     company, spanning campaign tooling, commerce experiences,
@@ -256,7 +221,7 @@ export default function HomePage() {
                   <div className="work-projects">
                     <div className="work-project work-project--featured">
                       <div className="work-project-featured-copy">
-                        <span className="work-project-label">Midia Pro</span>
+                        <span className="work-project-label">Campaign Tooling</span>
                         <p className="work-project-desc">
                           Architected and shipped a workflow that turned
                           campaign inputs into promotion-ready assets inside
@@ -265,13 +230,9 @@ export default function HomePage() {
                           teams.
                         </p>
                       </div>
-                      <WorkVideoPreview
-                        src="https://static-b2b.yandeh.com.br/tabloide_maker/videos/midia-pro-mkt.mp4"
-                        title="Midia Pro video"
-                      />
                     </div>
                     <div className="work-project work-project--secondary">
-                      <span className="work-project-label">SmartCare</span>
+                      <span className="work-project-label">Care Platform</span>
                       <p className="work-project-desc">
                         Newer product surface in the suite, shaped as part of
                         the broader platform evolution with the same concern
@@ -280,34 +241,13 @@ export default function HomePage() {
                       </p>
                     </div>
                     <div className="work-project work-project--secondary">
-                      <div className="work-split">
-                        <div className="work-split-copy">
-                          <span className="work-project-label">
-                            Abastece Shop
-                          </span>
-                          <p className="work-project-desc">
-                            Commerce-facing app work tied to the wider retail
-                            operation, with focus on dependable customer flows
-                            and product structure that could keep pace with
-                            business growth.
-                          </p>
-                        </div>
-                        <div className="work-side-media">
-                          <a
-                            href="https://play.google.com/store/apps/details?id=br.com.yandeh.compras&hl=pt_BR"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="work-shot-link"
-                            aria-label="Abrir Abastece Shop na Play Store"
-                          >
-                            <Image
-                              src={abasteceShopImage}
-                              alt="Screenshot do app Abastece Shop"
-                              className="work-shot-image"
-                            />
-                          </a>
-                        </div>
-                      </div>
+                      <span className="work-project-label">Commerce App</span>
+                      <p className="work-project-desc">
+                        Commerce-facing app work tied to the wider retail
+                        operation, with focus on dependable customer flows
+                        and product structure that could keep pace with
+                        business growth.
+                      </p>
                     </div>
                   </div>
                   <div className="work-tags">
@@ -323,20 +263,9 @@ export default function HomePage() {
                 <span className="work-num">02</span>
                 <div className="work-body">
                   <div className="work-top">
-                    <h3 className="work-title">Seller App</h3>
+                    <h3 className="work-title">Seller CRM</h3>
                     <span className="work-period">2024 — 2025</span>
                   </div>
-                  <p className="work-company">
-                    <a
-                      href="https://gruppe.com.br/"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="work-company-link"
-                    >
-                      Gruppe
-                    </a>{" "}
-                    · Software House · 50 logistics clients
-                  </p>
                   <p className="work-desc">
                     Built and maintained a seller-facing CRM handling 100+
                     orders/day and over $1M/month in operations. Improved the
@@ -357,47 +286,17 @@ export default function HomePage() {
               <div className="work-item">
                 <span className="work-num">03</span>
                 <div className="work-body">
-                  <div className="work-split">
-                    <div className="work-split-copy">
-                      <div className="work-top">
-                        <h3 className="work-title">Logi360 - Checklist</h3>
-                        <span className="work-period">2023 — 2024</span>
-                      </div>
-                      <p className="work-company">
-                        <a
-                          href="https://www.tecadilabs.com.br/"
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="work-company-link"
-                        >
-                          Tecadi Labs
-                        </a>{" "}
-                        · Logistics · 300K+ m² warehousing
-                      </p>
-                      <p className="work-desc">
-                        Delivered an offline-first checklist platform used in
-                        100+ daily field operations, with configurable
-                        templates, resilient sync, and a reusable white-label
-                        structure. Integrated Google ML Kit to support cargo
-                        inspections and cut manual verification time by 75%.
-                      </p>
-                    </div>
-                    <div className="work-side-media">
-                      <a
-                        href="https://play.google.com/store/apps/details?id=br.com.tecadilabs.checklist_app&hl=pt_BR"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="work-shot-link work-shot-link--wide"
-                        aria-label="Abrir Logi360 Checklist na Play Store"
-                      >
-                        <Image
-                          src={checklistImage}
-                          alt="Screenshot do app Logi360 Checklist"
-                          className="work-shot-image"
-                        />
-                      </a>
-                    </div>
+                  <div className="work-top">
+                    <h3 className="work-title">Field Operations Checklist</h3>
+                    <span className="work-period">2023 — 2024</span>
                   </div>
+                  <p className="work-desc">
+                    Delivered an offline-first checklist platform used in
+                    100+ daily field operations, with configurable templates,
+                    resilient sync, and a reusable white-label structure.
+                    Integrated ML-based vision to support cargo inspections
+                    and cut manual verification time by 75%.
+                  </p>
                   <div className="work-tags">
                     <span>Flutter</span>
                     <span>ML Kit</span>
@@ -412,26 +311,15 @@ export default function HomePage() {
                 <span className="work-num">04</span>
                 <div className="work-body">
                   <div className="work-top">
-                    <h3 className="work-title">GASS App</h3>
+                    <h3 className="work-title">B2B Management Suite</h3>
                     <span className="work-period">2021 — 2023</span>
                   </div>
-                  <p className="work-company">
-                    <a
-                      href="https://sistemagass.com/"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="work-company-link"
-                    >
-                      GASS
-                    </a>{" "}
-                    · Restaurant Management Consultancy
-                  </p>
                   <p className="work-desc">
-                    Built a Flutter app that consolidated 60+ management tools
-                    into one experience for 200+ B2B clients. Used no-code
-                    MVPs to validate new workflows before moving the best ones
-                    into the product roadmap, and supported adoption by
-                    training consultants on the rollout.
+                    Built an app that consolidated 60+ management tools into
+                    one experience for 200+ B2B clients. Used no-code MVPs to
+                    validate new workflows before moving the best ones into the
+                    product roadmap, and supported adoption by training
+                    consultants on the rollout.
                   </p>
                   <div className="work-tags">
                     <span>Flutter</span>
@@ -457,18 +345,9 @@ export default function HomePage() {
               a fit assessment. No install, no signup.
             </p>
             <p className="rt-body">
-              The briefing is auto-generated from{" "}
-              <a
-                href="/api/profile.md"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="rt-link"
-              >
-                /api/profile.md
-              </a>
-              . Copy it or open it pre-filled in ChatGPT or Claude — paste
-              your role description right after, and the AI will tell you
-              whether to reach out.
+              The briefing is auto-generated from my profile. Copy it or open
+              it pre-filled in ChatGPT or Claude — paste your role description
+              right after, and the AI will tell you whether to reach out.
             </p>
             <RecruiterTools prompt={recruiterPrompt} />
           </div>
@@ -489,22 +368,6 @@ export default function HomePage() {
             <a href="mailto:sandrini.dev@gmail.com" className="contact-email">
               sandrini.dev@gmail.com
             </a>
-            <div className="contact-links">
-              <a
-                href="https://github.com/GlGIO"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                GitHub ↗
-              </a>
-              <a
-                href="https://linkedin.com/in/giovannisandrini"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                LinkedIn ↗
-              </a>
-            </div>
           </div>
         </section>
       </main>
