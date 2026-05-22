@@ -246,12 +246,11 @@ export default function HomePage() {
                       </div>
                     </div>
                     <div className="work-project work-project--secondary">
-                      <span className="work-project-label">Care Platform</span>
+                      <span className="work-project-label">Care CRM</span>
                       <p className="work-project-desc">
-                        Newer product surface in the suite, shaped as part of
-                        the broader platform evolution with the same concern
-                        for reusable foundations, consistent flows, and room
-                        to scale.
+                        CRM surface built as part of the broader platform
+                        evolution, with focus on reusable foundations,
+                        consistent operator flows, and room to scale.
                       </p>
                     </div>
                     <div className="work-project work-project--secondary">
