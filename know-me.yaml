@@ -20,19 +20,18 @@ experience:
     role: Product & Platform Engineer
     start: "2025"
     description: |
-      Business Tech in Retail — $100M annual GMV, 500+ sellers. Shipped
-      across multiple product surfaces including Midia Pro, SmartCare, and
-      Abastece Shop. Architected and launched an AI-driven workflow to turn
-      campaign inputs into promotion-ready assets, cutting production time
-      by 95% (60 min → 3 min). Owned revenue-critical flows across Flutter,
-      Nuxt, and Node.js APIs, including payment improvements that increased
-      conversion by up to 10%. Strengthened modular architecture, custom
-      state management, and multi-platform support to reduce regressions and
-      make releases and onboarding faster.
+      Business Tech in Retail. Shipped across multiple product surfaces
+      spanning campaign tooling, care, and commerce. Architected and launched
+      an AI-driven workflow to turn campaign inputs into promotion-ready
+      assets, drastically cutting production time. Owned revenue-critical
+      flows across Flutter, Nuxt, and Node.js APIs, including payment
+      improvements that increased conversion. Strengthened modular
+      architecture, custom state management, and multi-platform support to
+      reduce regressions and make releases and onboarding faster.
     stack: [TypeScript, Nuxt, Flutter, Node.js, AI Workflows, Payments]
     highlights:
-      - "Cut promotional asset production time 95% (60 min → 3 min)"
-      - "Owned payment flow improvements across app and APIs; +10% conversion"
+      - "Cut promotional asset production time via AI-driven workflow"
+      - "Owned payment flow improvements across app and APIs"
       - "Improved modular architecture and state management for safer releases"
       - "Supported multi-platform evolution across mobile, web, and desktop"
 
@@ -106,7 +105,7 @@ projects:
   - name: know-me
     description: Open source package for developer portfolios, combining a chat widget and MCP server so profile data can be queried directly by AI tools.
     stack: [TypeScript, React, MCP]
-  - name: Midia Pro
+  - name: Campaign Tooling
     description: Product workflow for generating campaign-ready promotional assets with dramatically shorter production time and tighter iteration loops for commercial teams.
     stack: [TypeScript, Nuxt, Flutter, Node.js, AI Workflows]
 
