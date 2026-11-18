@@ -2,11 +2,13 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Giovanni Sandrini — Engineer & Builder",
-  description: "Developer & Builder — Giovanni Sandrini",
+  title: "Giovanni Sandrini — Senior Product Engineer (AI & B2B SaaS)",
+  description:
+    "Giovanni Sandrini builds AI-native B2B products end to end: TypeScript, Node.js, React, applied AI and agent workflows.",
   openGraph: {
-    title: "Giovanni Sandrini — Engineer & Builder",
-    description: "Developer & Builder — Giovanni Sandrini",
+    title: "Giovanni Sandrini — Senior Product Engineer (AI & B2B SaaS)",
+    description:
+      "Giovanni Sandrini builds AI-native B2B products end to end: TypeScript, Node.js, React, applied AI and agent workflows.",
   },
   icons: { icon: "/favicon.svg" },
 };
