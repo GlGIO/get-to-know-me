@@ -1,92 +1,140 @@
 identity:
   name: Giovanni Sandrini
-  title: Engineer · Systems Thinker · Builder
+  title: Senior Product Engineer · AI & B2B SaaS
   location: Itajaí, BR
   bio: |
-    I build products from the ground up and see them through to production —
-    across mobile, web, and backend.
+    I build AI-native B2B products end to end, from the architecture to the
+    rollout and the metrics after launch, across web, backend and mobile.
 
 siteUrl: https://www.sandrinidev.com.br/
 
 summary: |
-  Five years shipping across e-commerce, logistics, and B2B. My work spans
-  Flutter, TypeScript, and Node.js, but the common thread is ownership — I
-  care about the whole system: architecture, UX, rollout, and the metrics
-  after it ships. I'm at my best in problems where the engineering and the
-  product decision are part of the same conversation.
+  Senior product engineer with 5+ years shipping B2B SaaS, commerce and
+  logistics products. TypeScript and Node.js at the core, React, Next.js and
+  Vue/Nuxt on the web, and a long Flutter background on mobile. For the last
+  two years most of my work has been applied AI in production: LLM features
+  with tool calling, RAG, multimodal generation, evals and prompt versioning,
+  plus agent workflows that change how a whole engineering team delivers.
+  At Yandeh I lead architecture and end-to-end delivery across three products
+  and mentor two developers. I care about the whole system: architecture,
+  UX, rollout and the numbers after it ships.
 
 experience:
-  - company: Retail Tech Company
-    role: Product & Platform Engineer
-    start: "2025"
+  - company: Yandeh
+    role: Senior Software Engineer
+    start: "Apr 2025"
+    location: Remote, Brazil
     description: |
-      Business Tech in Retail — $100M annual GMV, 500+ sellers. Shipped
-      across multiple product surfaces spanning campaign tooling, care, and
-      commerce. Architected and launched an AI-driven workflow to turn
-      campaign inputs into promotion-ready assets, cutting production time
-      by 95% (60 min → 3 min). Owned revenue-critical flows across Flutter,
-      Nuxt, and Node.js APIs, including payment improvements that increased
-      conversion by up to 10%. Strengthened modular architecture, custom
-      state management, and multi-platform support to reduce regressions and
-      make releases and onboarding faster.
-    stack: [TypeScript, Nuxt, Flutter, Node.js, AI Workflows, Payments]
-    highlights:
-      - "Cut promotional asset production time 95% (60 min → 3 min)"
-      - "Owned payment flow improvements across app and APIs; +10% conversion"
-      - "Improved modular architecture and state management for safer releases"
-      - "Supported multi-platform evolution across mobile, web, and desktop"
+      Technology company for retail with several solutions ($100M annual GMV,
+      500+ sellers). Leads architecture and end-to-end delivery across three
+      products and mentors two developers. Started on Abastece Shop, the
+      e-commerce app, and moved in January 2026 to the innovation squad that
+      owns the AI products.
 
-  - company: Gruppe
+      Cartazi (https://cartazi.com.br, AI marketing product): a self-serve
+      product for retailers, who describe an offer and get a promo tabloid
+      (PDF to print or PNG for WhatsApp), a banner with the store's products,
+      prices and style, or an 8-second video for WhatsApp and Stories. Built
+      from zero, driving the architecture and the product and technical decisions. Nuxt monorepo in
+      TypeScript, LLM tool calling, multimodal image and video generation,
+      RAG over each customer's purchases to suggest products to promote,
+      multi-provider generation with fallback, and guards that check each
+      image against the request. Evals and prompt versioning cut images that
+      needed a regeneration from about 1 in 10 to about 0.5-1% (estimate).
+      Campaign creation went from 2-3 hours with designers to 2-3 minutes;
+      about 2,000 assets a month and growing.
+
+      SmartCare (support and sales CRM): led the multi-tenant migration so
+      the product could be sold to other companies. Weighed a deployment per
+      client, a schema per client and a shared schema, and chose a shared
+      schema with tenant and organization IDs, a tenant-injecting data-access
+      middleware and Postgres row-level security. Agents wrote 40,000+ lines
+      under his review across 122 tables and about 50 million records. Added
+      a CI/CD gate where real users of two tenants call business endpoints
+      after each deploy. Cutover with one hour of announced downtime, no
+      rollback, no incident; the CRM now serves several companies.
+      Also built the CloudTalk voice integration through webhooks (calls
+      reach the agent with customer data, a transcript and an automatic
+      ticket; over a hundred calls a day, 15+ agents), moved outbound
+      messaging from an in-process queue to SNS/SQS with Lambda consumers
+      (99.9% of campaign sends delivered), integrations with Meta and push,
+      and AI features in client onboardings (automatic ticket
+      categorization, action suggestions for agents). Designing the AI flows
+      for the support and sales service, with a target of under 50% human
+      handoff (in progress).
+
+      AI engineering harness: proposed and built, with a staff engineer, the
+      company's harness for coding agents, packaged as a Claude Code plugin.
+      Giovanni owned the workflows and the integrations with internal tools;
+      the staff engineer owned the spec side. Pilot Feature takes a spec to a
+      pull request: preflight checks, spec sign-off, plan, implementation,
+      migrations scored before they run in staging, tests as a real user,
+      and an adversarial AI review before the human one. Agents never merge
+      or deploy. Used by 20+ developers across five teams; about 90% of runs
+      finish with no human interaction, and small and medium features run in
+      about 2-3 hours.
+
+      Abastece Shop: redesigned the Flutter checkout state management and
+      payment validation, contributing to a conversion increase of up to 10%.
+    stack: [TypeScript, Node.js, Nuxt, React, Flutter, PostgreSQL, AWS SNS/SQS, Lambda, LLM tool calling, RAG, Evals, Claude Code]
+    highlights:
+      - "Cartazi: campaign creation from 2-3 hours to 2-3 minutes; about 2,000 assets a month"
+      - "Multi-tenant migration: 122 tables, about 50M records, no rollback, no incident"
+      - "AI harness used by 20+ developers in 5 teams; about 90% of runs with no human interaction"
+      - "CloudTalk voice integration: over a hundred calls a day handled inside the CRM"
+      - "Messaging moved to SNS/SQS: 99.9% of campaign sends delivered"
+      - "Checkout work contributing to up to +10% conversion"
+
+  - company: Gruppe Tecnologia
     role: Software Engineer
-    start: "2024"
-    end: "2025"
+    start: "Nov 2023"
+    end: "Apr 2025"
     description: |
       Software house serving 50 logistics clients. Built and maintained a
-      seller-facing CRM processing 100+ orders/day and over $1M/month in
-      operations. Engineered and scaled a serverless Node.js backend that
-      cut infrastructure costs by 30%. Strengthened the product foundations
-      around auth, session handling, typed networking, caching, and error
-      flows. Designed a dynamic discount rules engine on top of a NoSQL
-      model, enabling targeted campaign logic that the previous software
-      could not support. Translated complex logistics requirements into a
+      seller-facing CRM processing 100+ orders/day and about USD 1M/month in
+      operations. Moved the backend to serverless (AWS Lambda) to absorb a
+      monthly order peak, cutting infrastructure costs by 30%. Designed a
+      configurable discount rules engine so customer-specific pricing needed
+      no one-off code. Built the React sales portal and a Flutter product
+      from zero to one. Translated complex logistics requirements into a
       technical roadmap with 100% on-time delivery on critical milestones.
-    stack: [Node.js, AWS Lambda, Flutter, NoSQL, Serverless, CRM]
+    stack: [Node.js, AWS Lambda, React, Flutter, MongoDB, Kafka (consumer), Serverless]
     highlights:
-      - "Processed $1M+/month in orders"
-      - "Cut infra cost 30% via serverless rearchitecture"
-      - "Built dynamic discount rules engine for targeted campaigns"
+      - "About USD 1M/month in orders through the CRM"
+      - "Cut infrastructure cost 30% with a serverless move"
+      - "Configurable discount rules engine for targeted campaigns"
       - "100% on-time delivery across critical milestones"
 
   - company: Tecadi Labs
     role: Mobile Engineer
-    start: "2023"
-    end: "2024"
+    start: "Oct 2022"
+    end: "Nov 2023"
     description: |
       Logistics operator with 300K+ m² of warehousing. Delivered an
       offline-first checklist platform used across 100+ daily field
       operations, with configurable templates and resilient sync for
       low-connectivity environments. Implemented a modular white-label
-      architecture with reusable flows and branding layers, improving reuse
-      across clients. Integrated Google ML Kit to support cargo inspections
-      with real-time image and data analysis, cutting manual verification
-      time by 75%.
-    stack: [Flutter, Offline-first, ML Kit, Clean Architecture, White-label]
+      architecture with reusable flows and branding layers. Integrated Google
+      ML Kit (OCR) to support cargo inspections, cutting manual verification
+      time by 75%. Also worked on the React front end of the checklist portal.
+    stack: [Flutter, Offline-first, ML Kit, OCR, React, Clean Architecture, White-label]
     highlights:
       - "Supported 100+ daily field operations with resilient offline sync"
       - "Built modular white-label architecture for reuse across clients"
-      - "Cut manual cargo verification time 75% via ML Kit integration"
+      - "Cut manual cargo verification time 75% with ML Kit OCR"
 
   - company: GASS
     role: Mobile Engineer
-    start: "2021"
-    end: "2023"
+    start: "Feb 2021"
+    end: "Oct 2022"
     description: |
-      Restaurant management consultancy. Built a Flutter app consolidating
-      60+ management tools into a single experience for 200+ B2B clients.
-      Delivered no-code MVPs to validate new workflows quickly, then moved
-      the strongest ideas into the product roadmap. Also led enablement with
-      consultants so client onboarding and adoption stayed consistent as the
-      app expanded.
+      Restaurant management consultancy, where the software career started:
+      first helping an external team with deep knowledge of the existing
+      tools and their users, then learning Flutter. Built a Flutter app
+      consolidating 60+ management tools into a single experience for 200+
+      B2B clients. Delivered no-code MVPs to validate new workflows quickly,
+      then moved the strongest ideas into the product roadmap, and trained
+      consultants so client onboarding stayed consistent.
     stack: [Flutter, Firebase, No-code MVPs, Enablement]
     highlights:
       - "Consolidated 60+ tools for 200+ B2B clients"
@@ -94,32 +142,35 @@ experience:
       - "Trained consultants to improve rollout consistency and adoption"
 
 skills:
-  primary: [TypeScript, Dart, Flutter, Node.js, React, Nuxt]
-  secondary: [NestJS, PostgreSQL, Redis, AWS Lambda, Firebase, Docker, CI/CD, Vue, Serverless]
-  learning: [MCP, edge runtimes, AI agentic workflows]
+  primary: [TypeScript, Node.js, React, Next.js, Vue / Nuxt, Flutter, PostgreSQL, LLM applications, RAG, Tool calling, Agents, Evals, Prompt versioning]
+  secondary: [NestJS, Fastify, Redis, MongoDB, AWS (Lambda, SQS, SNS, S3, RDS), Docker, CI/CD, GitHub Actions, Playwright, Datadog, Dynatrace, Embeddings, pgvector, Multimodal generation, MCP, Claude Code]
   notes: |
     I reach for the boring, durable solution first. AI shows up when it
     removes real work, shortens feedback loops, or makes a product more
-    useful — not as decoration.
+    useful, not as decoration. Python is light use (some AI features and
+    study), not my day-to-day language.
 
 projects:
+  - name: SpeakMate
+    description: Personal project. A real-time AI English teacher, built from zero. The conversation runs over WebRTC with OpenAI's real-time voice model; the transcript is then checked against a syllabus and skills, and the lessons adapt over time. Hardest parts were voice latency and useful feedback while the user is still speaking. Giovanni uses it every week; a few friends have access.
+    stack: [Next.js, React, WebRTC, OpenAI Realtime, TypeScript]
   - name: know-me
-    description: Open source package for developer portfolios, combining a chat widget and MCP server so profile data can be queried directly by AI tools.
+    url: https://www.npmjs.com/package/@glgio/know-me
+    description: Open-source npm package for developer portfolios. A chat widget plus an MCP server so AI tools can query a developer profile directly. This site runs it at /api/mcp.
     stack: [TypeScript, React, MCP]
-  - name: Campaign Tooling
-    description: Product workflow for generating campaign-ready promotional assets with dramatically shorter production time and tighter iteration loops for commercial teams.
-    stack: [TypeScript, Nuxt, Flutter, Node.js, AI Workflows]
 
 availability:
   status: open
-  preferredRoles: [Senior Full-stack, Tech Lead, Staff Engineer]
-  notes: Remote-friendly, BR / LatAm hours.
+  preferredRoles: [Senior Product Engineer, AI Product Engineer, Full-Stack Product Engineer, Forward Deployed Engineer]
+  notes: Remote from Brazil, as an employee or contractor. Overlaps with US hours (shifts up to 21:00 BRT).
 
 links:
+  - label: LinkedIn
+    url: https://www.linkedin.com/in/sandrinidev
   - label: GitHub
     url: https://github.com/GlGIO
-  - label: LinkedIn
-    url: https://linkedin.com/in/giovannisandrini
+  - label: know-me on npm
+    url: https://www.npmjs.com/package/@glgio/know-me
 
 contact:
   email: sandrini.dev@gmail.com
