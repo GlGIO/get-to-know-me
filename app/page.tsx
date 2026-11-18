@@ -384,14 +384,26 @@ export default function HomePage() {
                 <span className="work-num">01</span>
                 <div className="work-body">
                   <div className="work-top">
-                    <h3 className="work-title">SpeakMate</h3>
-                    <span className="work-period">Personal · In progress</span>
+                    <h3 className="work-title">Speakmate</h3>
+                    <span className="work-period">Personal project</span>
                   </div>
+                  <p className="work-company">
+                    <a
+                      href="https://speakmate.sandrinidev.com.br/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="work-company-link"
+                    >
+                      speakmate.sandrinidev.com.br
+                    </a>{" "}
+                    · Live
+                  </p>
                   <p className="work-desc">
                     A real-time AI English teacher, built from zero. The
                     conversation runs over WebRTC with a real-time voice model;
                     the transcript is then checked against a syllabus and
-                    skills, and the lessons adapt over time. I use it
+                    skills, and the lessons adapt over time. It is live:
+                    five free speaking minutes, then a monthly plan. I use it
                     every week.
                   </p>
                   <div className="work-tags">

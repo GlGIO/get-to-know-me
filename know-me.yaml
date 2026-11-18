@@ -151,8 +151,9 @@ skills:
     study), not my day-to-day language.
 
 projects:
-  - name: SpeakMate
-    description: Personal project. A real-time AI English teacher, built from zero. The conversation runs over WebRTC with OpenAI's real-time voice model; the transcript is then checked against a syllabus and skills, and the lessons adapt over time. Hardest parts were voice latency and useful feedback while the user is still speaking. Giovanni uses it every week; a few friends have access.
+  - name: Speakmate
+    url: https://speakmate.sandrinidev.com.br/
+    description: Personal project, live with Google sign-in, five free speaking minutes and then a monthly plan. A real-time AI English teacher, built from zero. The conversation runs over WebRTC with OpenAI's real-time voice model; the transcript is then checked against a syllabus and skills, and the lessons adapt over time. Hardest parts were voice latency and useful feedback while the user is still speaking. Giovanni uses it every week; a few friends have access.
     stack: [Next.js, React, WebRTC, OpenAI Realtime, TypeScript]
   - name: know-me
     url: https://www.npmjs.com/package/@glgio/know-me

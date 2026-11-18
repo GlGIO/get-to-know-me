@@ -538,9 +538,20 @@ export default function DetailsPage() {
                 <span className="work-num">01</span>
                 <div className="work-body">
                   <div className="work-top">
-                    <h3 className="work-title">SpeakMate</h3>
-                    <span className="work-period">Personal · In progress</span>
+                    <h3 className="work-title">Speakmate</h3>
+                    <span className="work-period">Personal project</span>
                   </div>
+                  <p className="work-company">
+                    <a
+                      href="https://speakmate.sandrinidev.com.br/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="work-company-link"
+                    >
+                      speakmate.sandrinidev.com.br
+                    </a>{" "}
+                    · Live
+                  </p>
                   <p className="work-desc">
                     A real-time AI English teacher, built from zero. The
                     conversation runs over WebRTC with a real-time voice model;
@@ -548,7 +559,8 @@ export default function DetailsPage() {
                     skills, and the lessons adapt over time. I started it because my paid English course felt repetitive,
                     and used it to learn WebRTC and how voice models work
                     underneath. The hardest parts were voice latency and giving
-                    useful feedback while the person is still speaking. I use it
+                    useful feedback while the person is still speaking. It is live:
+                    five free speaking minutes, then a monthly plan. I use it
                     every week.
                   </p>
                   <div className="work-tags">
