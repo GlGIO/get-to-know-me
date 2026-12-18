@@ -74,17 +74,6 @@ body:has(.shop):not(:has(.shop--embedded)) {
     url('/loja/wall-patina.svg');
   background-size: 100% 100%, 100% 100%, 640px 640px;
 }
-.scene::before {
-  /* painted-paper grain */
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: 4;
-  pointer-events: none;
-  opacity: 0.16;
-  mix-blend-mode: soft-light;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.1 0 0 0 0 0.1 0 0 0 0 0.2 0 0 0 0.55 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E");
-}
 .stage::before,
 .stage::after {
   content: "";
@@ -100,8 +89,7 @@ body:has(.shop):not(:has(.shop--embedded)) {
   height: 465px;
   background: linear-gradient(95deg, rgba(255, 157, 105, 0.3), rgba(255, 197, 127, 0.12) 60%, transparent);
   clip-path: polygon(0 0, 13% 0, 100% 100%, 44% 100%);
-  filter: blur(18px);
-  mix-blend-mode: screen;
+  opacity: .72;
 }
 .stage::after {
   /* Bip's CRT spills a little mint light onto the wall. */
@@ -110,8 +98,7 @@ body:has(.shop):not(:has(.shop--embedded)) {
   width: 390px;
   height: 350px;
   background: radial-gradient(ellipse, rgba(124, 245, 200, 0.25), transparent 72%);
-  filter: blur(12px);
-  mix-blend-mode: screen;
+  opacity: .72;
 }
 .light-wash {
   position: absolute;
@@ -123,7 +110,7 @@ body:has(.shop):not(:has(.shop--embedded)) {
     radial-gradient(ellipse 20% 31% at 75% 38%, rgba(255, 214, 127, 0.26), transparent 78%),
     radial-gradient(ellipse 17% 15% at 76% 56%, rgba(118, 255, 211, 0.16), transparent 80%),
     linear-gradient(90deg, rgba(255, 160, 105, 0.07), transparent 33%, transparent 66%, rgba(255, 212, 125, 0.06));
-  mix-blend-mode: screen;
+  opacity: .74;
 }
 .scene-light {
   /* vignette, like a frame from a film */
@@ -2109,12 +2096,6 @@ body:has(.shop):not(:has(.shop--embedded)) {
   }
   .lamp-cone { height: 700px; }
 
-  /* Small compositor-friendly parallax; the large counter and light cones stay still. */
-  .window,
-  .signboard,
-  .shelves {
-    transition: translate 180ms ease-out;
-  }
 }
 
 /* ============================================================

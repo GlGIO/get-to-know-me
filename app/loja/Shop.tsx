@@ -90,11 +90,10 @@ export default function Shop({ projects, openToWork, embedded = false, active = 
     };
     fit();
     window.addEventListener("resize", fit);
-    // Open the shop once the frame is sized, so the intro plays in place.
-    const raf = requestAnimationFrame(() => setOpened(true));
+    // Open after sizing even when the browser throttles animation frames.
+    setOpened(true);
     return () => {
       window.removeEventListener("resize", fit);
-      cancelAnimationFrame(raf);
     };
   }, []);
 
@@ -108,16 +107,12 @@ export default function Shop({ projects, openToWork, embedded = false, active = 
     return () => window.clearTimeout(t);
   }, [opened, reduced, active]);
 
-  // Pointer drives Bip's eyes and the multiplane parallax.
+  // Bip tracks the pointer only while it is inside the shop.
   useEffect(() => {
     if (reduced || !active) return;
     let raf = 0;
     const scene = sceneRef.current;
-    const layers = ([
-      [".window", -5, -3],
-      [".signboard", -6, -2],
-      [".shelves", -10, -4],
-    ] as const).map(([selector, x, y]) => ({ element: scene?.querySelector<HTMLElement>(selector), x, y }));
+    if (!scene) return;
     const onMove = (e: globalThis.PointerEvent) => {
       cancelAnimationFrame(raf);
       raf = requestAnimationFrame(() => {
@@ -131,27 +126,12 @@ export default function Shop({ projects, openToWork, embedded = false, active = 
           robot.style.setProperty("--ex", `${((dx / len) * 9 * k).toFixed(2)}px`);
           robot.style.setProperty("--ey", `${((dy / len) * 6 * k).toFixed(2)}px`);
         }
-        if (window.innerWidth >= STAGE_MIN_VIEWPORT) {
-          const px = (e.clientX / window.innerWidth) * 2 - 1;
-          const py = (e.clientY / window.innerHeight) * 2 - 1;
-          for (const { element, x, y } of layers) {
-            if (element) element.style.translate = `${(px * x).toFixed(1)}px ${(py * y).toFixed(1)}px`;
-          }
-        }
       });
     };
-    const onResize = () => {
-      if (window.innerWidth < STAGE_MIN_VIEWPORT) {
-        for (const { element } of layers) element?.style.removeProperty("translate");
-      }
-    };
-    window.addEventListener("pointermove", onMove);
-    window.addEventListener("resize", onResize);
+    scene.addEventListener("pointermove", onMove);
     return () => {
-      window.removeEventListener("pointermove", onMove);
-      window.removeEventListener("resize", onResize);
+      scene.removeEventListener("pointermove", onMove);
       cancelAnimationFrame(raf);
-      for (const { element } of layers) element?.style.removeProperty("translate");
     };
   }, [reduced, active]);
 
