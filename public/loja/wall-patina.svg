@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 640 640">
+  <defs>
+    <filter id="plaster" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".025 .035" numOctaves="3" seed="9" stitchTiles="stitch"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 .08  0 0 0 0 .21  0 0 0 0 .22  0 0 0 .22 0"/>
+    </filter>
+    <filter id="flecks" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".34" numOctaves="2" seed="13" stitchTiles="stitch"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 .95  0 0 0 0 .82  0 0 0 0 .59  0 0 0 .12 0"/>
+    </filter>
+  </defs>
+  <rect width="640" height="640" filter="url(#plaster)"/>
+  <rect width="640" height="640" filter="url(#flecks)"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M-35 128c82-34 146-11 221-36s115-22 178-4" stroke="#b7b79a" stroke-opacity=".07" stroke-width="21"/>
+    <path d="M252 438c48-30 82-35 127-13s105 13 151-7" stroke="#102c39" stroke-opacity=".10" stroke-width="35"/>
+    <path d="M-20 556c70-23 103-19 149-1s107 17 158-9" stroke="#c4bd92" stroke-opacity=".06" stroke-width="14"/>
+    <path d="M403 184c59 19 117 11 259-18" stroke="#122f38" stroke-opacity=".08" stroke-width="19"/>
+  </g>
+  <g fill="#efd3a1" opacity=".11">
+    <circle cx="111" cy="84" r="2"/><circle cx="418" cy="58" r="1.5"/><circle cx="554" cy="303" r="2.5"/>
+    <circle cx="52" cy="389" r="1"/><circle cx="288" cy="509" r="1.5"/><circle cx="605" cy="562" r="2"/>
+  </g>
+</svg>

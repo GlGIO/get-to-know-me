@@ -14,11 +14,11 @@ export default function ProfileChat() {
         "What is his strongest stack?",
       ]}
       theme={{
-        accent: "#b8ff3c",
-        onAccent: "#0f0f0f",
-        background: "#0f0f0f",
-        foreground: "#ededed",
-        border: "#1c1c1c",
+        accent: "#7cf5c8",
+        onAccent: "#141327",
+        background: "#1b1a2e",
+        foreground: "#fff4dc",
+        border: "#39364f",
       }}
     />
   );

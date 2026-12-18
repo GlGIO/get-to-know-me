@@ -155,6 +155,18 @@ projects:
     url: https://speakmate.sandrinidev.com.br/
     description: Personal project, live with Google sign-in, five free speaking minutes and then a monthly plan. A real-time AI English teacher, built from zero. The conversation runs over WebRTC with OpenAI's real-time voice model; the transcript is then checked against a syllabus and skills, and the lessons adapt over time. Hardest parts were voice latency and useful feedback while the user is still speaking. Giovanni uses it every week; a few friends have access.
     stack: [Next.js, React, WebRTC, OpenAI Realtime, TypeScript]
+  - name: Igrejar
+    url: https://igrejar-web.vercel.app/
+    description: Personal product, a management platform for church communities ("o app da sua igreja na palma da mão"). Three separate codebases, an admin web panel, a mobile app for members and an API, developed spec-first with OpenSpec and AI agents.
+    stack: [Next.js, React, Flutter, NestJS, Prisma, PostgreSQL, TypeScript]
+  - name: Pokerzinho
+    url: https://pokerzinho.sandrinidev.com.br/
+    description: Personal project for a friends' poker group. A dashboard with ranking, records and tournament history computed automatically, a live tournament controller for the phone (players, rebuys, timer and blinds, PIN protected) and a read-only TV screen with a giant timer. Closing a tournament records the podium and updates the ranking instantly.
+    stack: [React, Vite, TypeScript, Vercel Functions, Neon Postgres]
+  - name: Apaga o 7x1
+    url: https://7x1.sandrinidev.com.br/
+    description: Personal project, a short web card game about trying to erase Germany's goals from the 7x1 timeline. Brazil always starts with one goal; the player uses tactical, time-travel, legendary and joke cards to reduce the seven goals conceded. Balanced with a simulation script.
+    stack: [React, Vite, TypeScript, Tailwind CSS]
   - name: know-me
     url: https://www.npmjs.com/package/@glgio/know-me
     description: Open-source npm package for developer portfolios. A chat widget plus an MCP server so AI tools can query a developer profile directly. This site runs it at /api/mcp.
